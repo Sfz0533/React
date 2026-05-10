@@ -1,0 +1,25 @@
+  checking node js install or not
+1 ) open the   CMD (command promp) type  :  node -v
+
+-- not install then install it
+2) follow this steps of my video
+
+3) install and check the version 
+
+4) then where we have to create a project choose the location open on that   cmd   and type    npm create vite@latest new_project
+
+5) select the framework   React
+
+6) select variant JavaScript + React Compiler
+
+7) use rolldown-vite (Experimental)?  NO
+
+8) install with npm and start now  --  yes
+
+9) select it with left click and click right button of mouse
+
+10) open VS Code
+
+11) open file   and type --- ( cd new_project   )   new_project means file name
+
+12) then  type --(  npm run dev  )
